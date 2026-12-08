@@ -1,5 +1,5 @@
 {% set name = "pyinstaller-hooks-contrib" %}
-{% set version = "2026.10" %}
+{% set version = "2026.11" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyinstaller_hooks_contrib-{{ version }}.tar.gz
-  sha256: 7e906c659522e592a1680f30f709ffb6333277141a695926aa7190592205c5e3
+  sha256: f7e95f6fccc8a7120464fb3cd2bcaad8e89009665290cedb1e72231fc0314de8
   patches:
     - collect-conda-certifi-bundle.patch
 
